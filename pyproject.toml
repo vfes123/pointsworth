@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pointsworth"
+version = "0.1.0"
+description = "Work out whether a trip is better booked with points or cash."
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "Vincent Fesenmeier" }]
+keywords = ["travel", "points", "miles", "award-travel", "cli"]
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[project.scripts]
+pointsworth = "pointsworth.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/vfes123/pointsworth"
+Issues = "https://github.com/vfes123/pointsworth/issues"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
